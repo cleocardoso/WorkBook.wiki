@@ -1,5 +1,7 @@
-# Requisitos Funcionais e não funcionais
-  **Requisitos Funcionais**
+# Requisitos Funcionais e Não funcionais
+
+ *  **Requisitos Funcionais**
+
 RF001: Cadastro de Usuários
 
 RF002: Busca por Profissionais
@@ -10,7 +12,7 @@ RF004: Visualização de Perfil Profissional
 
 RF005: Recuperar Senha
 
-  **Requisitos Não Funcionais**
+ *  **Requisitos Não Funcionais**
 
 RNF001: O sistema deve ser feito em linguagem Python.
 
