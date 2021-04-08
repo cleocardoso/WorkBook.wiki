@@ -1,1 +1,0 @@
-Instalação detalhada do ambiente de desenvolvimento.
