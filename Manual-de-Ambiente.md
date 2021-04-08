@@ -10,7 +10,9 @@
 
 5 - Rode as migrações.
 
-    **Windows:**
+     
+  **Windows:**
+
 
 
 * git clone https://github.com/cleocardoso/WorkBook.git
