@@ -1,1 +1,1 @@
-Documentação detalhada sobre a instalação do ambiente de desenvolvimento.
+Instalação detalhada do ambiente de desenvolvimento.
