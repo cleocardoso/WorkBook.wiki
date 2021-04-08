@@ -1,1 +1,30 @@
-ORIENTAÇÕES PARA EXECUÇÃO DO PROJETO EM UMA MÁQUINA LOCAL
+**Orientações para execução do projeto em uma máquina local.**
+
+1 - Clone esse repositório.
+
+2 - Crie um virtualenv com Python 3.
+
+3 - Ative o virtualenv.
+
+4 - Instale as dependências.
+
+5 - Rode as migrações.
+
+    **Windows:** 
+
+
+* git clone https://github.com/cleocardoso/WorkBook.git
+* python3 -m venv .venv 
+* source .venv/bin/activate
+* pip install -r requirements.txt  
+* python contrib/env_gen.py
+* python manage.py makemigrations
+* python manage.py migrate   
+ 
+   **Linux: **       
+  
+* git clone https://github.com/cleocardoso/WorkBook.git
+* source env/bin/activate 
+* pip install -r requirements.txt  
+* python manage.py makemigrations
+* python manage.py migrate
