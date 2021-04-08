@@ -10,7 +10,7 @@
 
 5 - Rode as migrações.
 
-    **Windows:** 
+    **Windows:**
 
 
 * git clone https://github.com/cleocardoso/WorkBook.git
@@ -21,7 +21,7 @@
 * python manage.py makemigrations
 * python manage.py migrate   
  
-   **Linux: **       
+   **Linux:**      
   
 * git clone https://github.com/cleocardoso/WorkBook.git
 * source env/bin/activate 
