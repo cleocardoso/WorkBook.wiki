@@ -10,6 +10,8 @@
 
 5 - Rode as migrações.
 
+6 - Rode o projeto
+
      
   **Windows:**
 
