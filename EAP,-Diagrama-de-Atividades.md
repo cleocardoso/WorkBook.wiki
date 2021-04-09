@@ -1,4 +1,4 @@
-# EAP (Estrutura Analítica do Projeto)
+**EAP (Estrutura Analítica do Projeto)**
 
 A EAP é uma subdivisão do trabalho do projeto em partes menores, seu objetivo é
 organizar o que deve ser feito para produzir as entregas do projeto. Garante o gerenciamento
