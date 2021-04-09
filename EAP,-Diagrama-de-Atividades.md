@@ -20,6 +20,14 @@ mostram as relações entre eles. Para mais detalhes da EAP do Sistema será dis
 um arquivo elaborado do LibreOffice junto com a entrega da documentação.
 
 
+## Lista de Atividades
+
+A lista de atividades do projeto é uma lista de gerenciamento que visa detalhar alguns
+pontos importantes de cada uma delas, os chamados atributos da atividade, como um
+identificador, uma descrição do escopo de trabalho em cada atividade a ser realizada e os
+recursos necessários para executá-las. Contém todas as funcionalidades do projeto. Definindo
+as atividades, dividindo-se o pacote de trabalho da EAP em componentes menores, que são as
+atividades necessárias para executar o pacote de trabalho.
 
 
 
