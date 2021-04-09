@@ -19,14 +19,17 @@
 * python3 -m venv .venv 
 * source .venv/bin/activate
 * pip install -r requirements.txt  
-* python contrib/env_gen.py
 * python manage.py makemigrations
 * python manage.py migrate   
+* python manage.py runserver
  
    **Linux:**      
   
-* git clone https://github.com/cleocardoso/WorkBook.git
-* source env/bin/activate 
-* pip install -r requirements.txt  
-* python manage.py makemigrations
-* python manage.py migrate
+ *  git clone https://github.com/cleocardoso/WorkBook.git
+*   sudo apt install python3-venv
+*   python3 -m venv venv
+*   source venv/bin/activate
+*   pip install -r requirements.txt  
+*   python manage.py makemigrations
+*   python manage.py migrate
+*   python manage.py runserver
